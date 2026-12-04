@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+.DS_Store
+
+# Local session data and generated digest parts
+*.jsonl
+*.jsonl.zst
+*_part[0-9]*.md
+private-digests/
