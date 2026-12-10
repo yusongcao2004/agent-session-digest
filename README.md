@@ -1,5 +1,7 @@
 # Agent session digest
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I use this script to turn local Codex and Claude Code sessions into private Markdown digests. Each entry contains selected prompts, reply excerpts, a tool call count and paths mentioned in edit requests. A listed path can come from an edit that failed.
 
 ## Try it on sample data
